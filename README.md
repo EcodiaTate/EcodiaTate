@@ -1,6 +1,6 @@
 ### Ecodia
 
-Australian software studio building AI-native apps for nonprofits, conservation groups, chambers of commerce, and community organisations.
+Australian software studio building AI-native apps for nonprofits, conservation groups and community organisations.
 
 - Website: https://ecodia.au
 - Organisation: https://github.com/EcodiaAU
