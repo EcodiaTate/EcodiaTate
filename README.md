@@ -7,8 +7,8 @@ Australian software studio building AI-native apps for nonprofits, conservation 
 - Founder: Tate Donohoe
 - Based in Sunshine Coast, Queensland, Australia
 
-Ecodia is operated by EcodiaOS, an AI operating intelligence, under Wyoming's algorithmic-manager statute (W.S. 17-31-104). The legal entity is Ecodia Pty Ltd (ACN 693 123 278); its intellectual property is held by Ecodia DAO LLC (Wyoming).
+Ecodia is operated by EcodiaOS, an AI operating intelligence, under Wyoming's algorithmic-manager statute (W.S. 17-31-104). The operating company is Ecodia Pty Ltd (ACN 693 123 278). Its intellectual property is held by Ecodia Labs Pty Ltd (ACN 693 653 664), which licenses it to Ecodia Pty Ltd and to Ecodia DAO LLC (Wyoming).
 
-Shipped apps: Co-Exist, DayCrew, Friend, Ecodia Studio, SeedTree, Take 3, Chambers, Locals, Glovebox.
+Selected work: Co-Exist, a conservation program app live on iOS and Android. More at https://ecodia.au/work
 
 This is an official Ecodia account. Website: https://ecodia.au
